@@ -1,6 +1,6 @@
 # Theme: Industrie, Dienstleistungen
 
-_Generated: 2026-10-27T08:10:35+00:00_
+_Generated: 2026-12-11T18:30:02+00:00_
 
 - Dataset count: **7**
 - Back to: [theme index](./index.md)
@@ -12,5 +12,5 @@ _Generated: 2026-10-27T08:10:35+00:00_
 | [100047](https://data.bs.ch/explore/dataset/100047/information/) | Smarte Strasse: Elektroauto-Ladestationen | 4159 | 2025-11-10T08:18:53.229000+00:00 |
 | [100149](https://data.bs.ch/explore/dataset/100149/information/) | Rohdaten-Zeitreihe der Belegung der Elektroauto-Ladestationen der IWB | 423098 | 2024-02-29T14:17:13.615000+00:00 |
 | [100196](https://data.bs.ch/explore/dataset/100196/information/) | Zeitreihe der Belegung der Elektroauto-Ladestationen der IWB | 107714 | 2022-09-21T03:28:52.377000+00:00 |
-| [100226](https://data.bs.ch/explore/dataset/100226/information/) | Kennzahlen zu den Basler Wohnvierteln und Landgemeinden - langer Datensatz | 2793 | 2025-10-17T08:15:35.570000+00:00 |
-| [100330](https://data.bs.ch/explore/dataset/100330/information/) | Handelsregister: Firmen mit Rechtsform und Standort | 19466 | 2026-10-27T00:06:13.777000+00:00 |
+| [100226](https://data.bs.ch/explore/dataset/100226/information/) | Kennzahlen zu den Basler Wohnvierteln und Landgemeinden - langer Datensatz | 3150 | 2026-12-10T13:31:19.647000+00:00 |
+| [100330](https://data.bs.ch/explore/dataset/100330/information/) | Handelsregister: Firmen mit Rechtsform und Standort | 19498 | 2026-12-11T00:06:43.582000+00:00 |
