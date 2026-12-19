@@ -1,6 +1,6 @@
 # Theme: Kriminalität, Strafrecht
 
-_Generated: 2026-10-27T08:10:35+00:00_
+_Generated: 2026-12-19T08:17:37+00:00_
 
 - Dataset count: **4**
 - Back to: [theme index](./index.md)
